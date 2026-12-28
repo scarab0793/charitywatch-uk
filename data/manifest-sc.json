@@ -591,6 +591,6 @@
     "sc"
   ],
   "source_file": "charities.csv",
-  "generated_utc": "2026-12-21T13:00:34.379868+00:00",
+  "generated_utc": "2026-12-28T14:20:32.703386+00:00",
   "notes": "Income/expenditure are only populated when supplied in input; this import does not verify their provenance."
 }
